@@ -1,0 +1,110 @@
+body{
+margin:0;
+overflow:hidden;
+background:#2b0050;
+font-family:Arial, Helvetica, sans-serif;
+color:white;
+}
+
+.hidden{display:none;}
+
+#moonScene{
+position:absolute;
+width:100%;
+height:100%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:radial-gradient(circle,#3a0070,#120022);
+}
+
+.moon{
+width:170px;
+height:170px;
+border-radius:50%;
+background:radial-gradient(circle at 30% 30%,#fff,#bbb,#888);
+box-shadow:0 0 60px #ffb3ff;
+cursor:pointer;
+animation:moonGlow 3s infinite alternate;
+}
+
+@keyframes moonGlow{
+from{box-shadow:0 0 40px #fff;}
+to{box-shadow:0 0 80px #ff66ff;}
+}
+
+.moonClick{
+margin-top:20px;
+color:#ffccff;
+}
+
+#question{
+position:absolute;
+width:100%;
+height:100%;
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.questionBox{
+text-align:center;
+}
+
+button{
+padding:15px 35px;
+font-size:18px;
+background:#ff4dff;
+border:none;
+border-radius:30px;
+color:white;
+}
+
+#universe{
+position:absolute;
+width:100%;
+height:100%;
+perspective:1000px;
+overflow:hidden;
+background:radial-gradient(circle,#3a0070,#120022);
+}
+
+#camera{
+width:100%;
+height:100%;
+transform-style:preserve-3d;
+}
+
+#galaxy{
+position:absolute;
+width:100%;
+height:100%;
+transform-style:preserve-3d;
+}
+
+.star{
+position:absolute;
+width:4px;
+height:4px;
+background:#ffffff;
+box-shadow:0 0 10px #ffffff;
+}
+
+.phrase{
+position:absolute;
+color:#ffccff;
+font-weight:bold;
+text-shadow:0 0 15px #ff00ff;
+}
+
+#letter{
+position:absolute;
+bottom:0;
+width:100%;
+height:55%;
+background:rgba(0,0,0,0.85);
+overflow-y:auto;
+padding:20px;
+}
